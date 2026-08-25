@@ -30,4 +30,4 @@ Instead of relying on high-level I/O abstractions (like `fopen` or `printf`), th
 gcc -Wall -Wextra -g my_cat.c -o my_cat
 
 # Run on any file
-./my_cat my_cat.c my_cat
+./my_cat my_cat.c
